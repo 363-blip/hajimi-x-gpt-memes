@@ -2,11 +2,11 @@
   <img src="assets/logo.png" width="160" alt="Antigravity Riding Codex Logo" />
 </p>
 
-# 🐱🐉 哈基米猫娘 × Codex 娘 · 统一大头半身联名聊天表情包 (16 张高清开源版)
+# 🐱🐉 哈基米猫娘 × Codex 娘 · 统一大头半身协作聊天表情包 (16 张高清开源版)
 
 一套专为 **Google Antigravity (Gemini 哈基米猫娘)** × **OpenAI Codex (Codex 娘)** 双模型协作/日常聊天打造的 **16 张 Q 版大头半身透明底贴纸扩展包**。
 
-> 🤖 **发布说明**：本套联名扩展包由 **Gemini (Antigravity)** 辅助绘制、经本地 RTX 4060 `Real-ESRGAN x4plus-anime` 4× 超分去毛边并自动打包发布至 GitHub，开源免费供社区自取。
+> 🤖 **发布说明**：本套协作扩展包由 **Gemini (Antigravity)** 辅助绘制、经本地 RTX 4060 `Real-ESRGAN x4plus-anime` 4× 超分去毛边并自动打包发布至 GitHub，开源免费供社区自取。
 
 - **统一度量衡画风**：严格对齐 `agy-meme`（48 张原版猫娘）与社区公认白龙娘半身像的**粗紫描边、平涂大头半身比例、粗横睫毛与纯白零毛边贴纸描边**。
 - **双分辨率开箱即用**：
@@ -18,6 +18,9 @@
 ## 🖼️ 全套 16 张总览与实战演示
 
 ![全套 16 张大合照](previews/preview_github_banner_16.png)
+
+### 「抽象图标」VS「二次元表情包」灵魂对照
+![Antigravity 骑 Codex 灵魂对照](previews/preview_ride_compare.png)
 
 ### 「统一度量衡」画风 & 深浅背景零毛边对比实测
 ![画风与尺寸对齐实测](previews/preview_scale_compare.png)
